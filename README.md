@@ -135,6 +135,6 @@ Lakshay
 B.Tech (CSE / AI-ML)
 Research-focused AI & NLP Enthusiast
 
-📜 License
+ License
 You are not allowed to modify these files these are for ypu only
 All rights reserved. 
